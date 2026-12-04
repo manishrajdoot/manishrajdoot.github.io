@@ -1,14 +1,84 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset='utf-8'>
-    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
-    <title>Find Chat</title>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <base href="./">
-    <meta http-equiv="refresh" content="0; url=./lobby.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090c18">
+  <title>Manish Rajdoot — The Grand Line</title>
+  <meta name="description" content="The cinematic developer portfolio of Manish Rajdoot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/portfolio.css">
 </head>
 <body>
-    <p>Redirecting to lobby page... <a href="./lobby.html">Click here if not redirected</a></p>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#hero" aria-label="Manish Rajdoot home"><span>MR</span><b>MANISH<br>RAJDOOT</b></a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a><a href="#work">Work</a><a href="#system">System</a>
+      <a class="nav-cta" href="#contact">Enter the crew <i>↗</i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> AVAILABLE FOR THE NEXT VOYAGE</p>
+        <h1><span>I BUILD</span><strong>IDEAS</strong><em>THAT MOVE.</em></h1>
+        <p class="intro">Developer. Maker. Lifelong explorer.<br>I turn curiosity into interfaces, tools and stories.</p>
+        <div class="hero-actions"><a class="primary" href="#work">Explore the work <i>↓</i></a><a class="text-link" href="https://github.com/manishrajdoot" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </div>
+      <aside class="hero-orbit" aria-label="Profile status">
+        <div class="orbit-ring"><span class="satellite"></span><div class="core"><b>MANISH</b><small>DEVELOPER / 2026</small></div></div>
+        <div class="data-chip one"><i></i><span>STATUS</span><b>Building</b></div>
+        <div class="data-chip two"><i></i><span>MODE</span><b>Curious</b></div>
+        <div class="data-chip three"><i></i><span>COURSE</span><b>Forward</b></div>
+      </aside>
+      <div class="scroll-cue"><span>SCROLL</span><i></i></div>
+    </section>
+
+    <section class="manifesto section" id="about">
+      <p class="section-index">01 — THE CAPTAIN'S LOG</p>
+      <div class="manifesto-grid">
+        <h2>MY DREAM IS<br><span>TO MAKE THINGS</span><br>WORTH REMEMBERING.</h2>
+        <div class="manifesto-copy"><p>Inspired by the freedom of the Grand Line and the courage to chase a seemingly impossible dream, I’m building a developer journey of my own.</p><p>I care about clarity, character and craft — the moment an idea becomes something you can feel, use and share.</p></div>
+      </div>
+      <div class="principles">
+        <article><b>01</b><h3>Move forward</h3><p>Ships do not reach new islands by staying in port.</p></article>
+        <article><b>02</b><h3>Stay curious</h3><p>Questions are instruments. Keep finding better ones.</p></article>
+        <article><b>03</b><h3>Build useful</h3><p>Design with purpose. Code with care. Ship with intent.</p></article>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <p class="section-index">02 — SELECTED VOYAGES</p>
+      <div class="work-head"><h2>WORK THAT<br><span>OPENED NEW ISLANDS.</span></h2><p>Selected projects built around real problems, playful interfaces and continuous learning.</p></div>
+      <div class="project-track">
+        <article class="project featured"><div class="project-art"><div class="p-window"><span>● ● ●</span><b>PARESHAAN</b><div class="p-ui"><i></i><i></i><i></i></div></div></div><div class="project-meta"><small>01 / PRODUCTIVITY PWA</small><h3>Pareshaan</h3><p>Daily tasks, alarms and reminders—built to work offline, feel personal and stay useful.</p><a href="https://github.com/manishrajdoot/Pareshaan" target="_blank" rel="noreferrer">View voyage ↗</a></div></article>
+        <article class="project"><div class="project-art green"><div class="p-window"><span>● ● ●</span><b>TASKVIBE</b><div class="p-ui cards"><i></i><i></i><i></i></div></div></div><div class="project-meta"><small>02 / TASK EXPERIENCE</small><h3>TaskVibe</h3><p>A neumorphic task manager with themes, scheduling and PWA-ready conveniences.</p><a href="https://github.com/manishrajdoot/TaskVibe" target="_blank" rel="noreferrer">View voyage ↗</a></div></article>
+        <article class="project"><div class="project-art violet"><div class="p-window"><span>● ● ●</span><b>TEXTCRAFT</b><div class="p-ui type"><i>Aa</i><i>11</i><i>24</i></div></div></div><div class="project-meta"><small>03 / CREATIVE TOOL</small><h3>TextCraft</h3><p>Text styling, font exploration and downloadable creative outputs.</p><a href="https://github.com/manishrajdoot/TextCraft" target="_blank" rel="noreferrer">View voyage ↗</a></div></article>
+        <article class="project"><div class="project-art coral"><div class="p-window"><span>● ● ●</span><b>CALCZESTORA</b><div class="p-ui calc"><i>7</i><i>8</i><i>9</i><i>×</i></div></div></div><div class="project-meta"><small>04 / DIGITAL TOOL</small><h3>CalcZestora</h3><p>A polished calculator experience with practical controls and PWA personality.</p><a href="https://github.com/manishrajdoot/calcZestora" target="_blank" rel="noreferrer">View voyage ↗</a></div></article>
+      </div>
+      <a class="fleet-link" href="https://github.com/manishrajdoot?tab=repositories" target="_blank" rel="noreferrer"><span>EXPLORE ALL 18+ REPOSITORIES</span><b>↗</b></a>
+    </section>
+
+    <section class="system section" id="system">
+      <p class="section-index">03 — CURRENT SYSTEM</p>
+      <div class="system-grid"><h2>THE SYSTEM<br><span>IS ALWAYS EVOLVING.</span></h2><div class="system-console"><p><span>01</span> DISCOVER THE QUESTION</p><p><span>02</span> DESIGN THE EXPERIENCE</p><p><span>03</span> BUILD WITH INTENTION</p><p><span>04</span> SHIP, LISTEN, IMPROVE</p><div class="signal"><i></i><span>LIVE</span><b>CURIOUS MODE</b></div></div></div>
+      <div class="toolbelt"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>TYPESCRIPT</span><span>PYTHON</span><span>GITHUB</span></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="section-index">04 — OPEN CHANNEL</p>
+      <h2>THE NEXT ISLAND<br>IS <span>YOURS.</span></h2>
+      <p>Have an idea, project or impossible-looking dream? Let’s make it real.</p>
+      <a class="primary" href="https://github.com/manishrajdoot" target="_blank" rel="noreferrer">Enter GitHub <i>↗</i></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#hero"><span>MR</span><b>MANISH<br>RAJDOOT</b></a><p>© 2026 — BUILT WITH CURIOSITY</p><a href="#hero">BACK TO TOP ↑</a></footer>
+  <script src="./js/portfolio.js"></script>
 </body>
-</html> 
+</html>
